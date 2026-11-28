@@ -1,6 +1,8 @@
 # Pannawat Ningcharoen | Profile
 
-![แมวดำยิ้มและยกอุ้งเท้า](images/profile-cat.png)
+![GIF แมวดำยิ้มและยกอุ้งเท้า](images/profile-cat.gif)
+
+GIF: [Employment22 บน Tenor](https://tenor.com/view/black-cat-smile-black-cat-clapping-black-cat-handshake-black-cat-with-teeth-black-cat-handshake-and-smile-gif-4310341960924461179)
 
 ยินดีต้อนรับสู่หน้าแนะนำตัวและรวมผลงานบน GitHub ของฉัน
 
