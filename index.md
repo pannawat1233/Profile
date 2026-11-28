@@ -1,5 +1,7 @@
 # Pannawat Ningcharoen | Profile
 
+![แมวดำยิ้มและยกอุ้งเท้า](images/profile-cat.png)
+
 ยินดีต้อนรับสู่หน้าแนะนำตัวและรวมผลงานบน GitHub ของฉัน
 
 ## เกี่ยวกับฉัน
