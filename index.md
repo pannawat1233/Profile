@@ -1,10 +1,10 @@
-# pannawat | Profile
+# Pannawat Ningcharoen | Profile
 
 ยินดีต้อนรับสู่หน้าแนะนำตัวและรวมผลงานบน GitHub ของฉัน
 
 ## เกี่ยวกับฉัน
 
-- ชื่อที่ใช้บน GitHub: **pannawat**
+- ชื่อ: **Pannawat Ningcharoen**
 - บัญชี GitHub: **pannawat1233**
 - พื้นที่นี้รวบรวมผลงานและบันทึกการเรียนรู้ด้านคอมพิวเตอร์
 
